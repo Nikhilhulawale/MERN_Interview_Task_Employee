@@ -1,0 +1,169 @@
+/* ================= CARD ================= */
+.employee-card {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(145deg, #ffffff, #f8fafc);
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+  font-family: "Segoe UI", sans-serif;
+  animation: slideUp 0.6s ease;
+}
+
+.employee-card h3 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 22px;
+  color: #1f2937;
+}
+
+/* ================= GRID ================= */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+/* ================= INPUTS ================= */
+.form-grid input,
+.form-grid textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1.5px solid #d1d5db;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.form-grid input:hover,
+.form-grid textarea:hover {
+  border-color: #6366f1;
+}
+
+.form-grid input:focus,
+.form-grid textarea:focus {
+  border-color: #4f46e5;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+  transform: scale(1.02);
+}
+
+/* ================= TEXTAREA ================= */
+.form-grid textarea {
+  grid-column: span 2;
+  resize: none;
+  height: 90px;
+}
+
+/* ================= GENDER ================= */
+.gender-box {
+  grid-column: span 2;
+  display: flex;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.gender-box label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: #eef2ff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gender-box label:hover {
+  background: #c7d2fe;
+}
+
+.gender-box input {
+  accent-color: #4f46e5;
+}
+
+/* ================= CHECKBOX ================= */
+.checkbox-box {
+  grid-column: span 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f1f5f9;
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+
+.checkbox-box input {
+  accent-color: #4f46e5;
+}
+
+/* ================= FILE INPUT ================= */
+.file-input {
+  grid-column: span 2;
+}
+
+.file-input input {
+  padding: 8px;
+  border: 2px dashed #c7d2fe;
+  background: #eef2ff;
+  cursor: pointer;
+}
+
+.file-input input:hover {
+  background: #e0e7ff;
+}
+
+/* ================= BUTTONS ================= */
+.action-buttons {
+  grid-column: span 2;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.btn {
+  padding: 12px 26px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* PRIMARY */
+.btn-primary {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.4);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(79, 70, 229, 0.5);
+}
+
+/* SECONDARY */
+.btn-secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.btn-secondary:hover {
+  background: #d1d5db;
+  transform: scale(1.05);
+}
+
+/* ================= ANIMATION ================= */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
