@@ -1,0 +1,7 @@
+const mongoose = require("mongoose");
+
+module.exports = mongoose.model("State",
+    new mongoose.Schema({
+        name: { type: String, required: true }
+    })
+);

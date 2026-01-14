@@ -12,10 +12,6 @@ app.use(cors());
 app.use(express.json());
 app.use("/uploads", express.static("uploads"));
 
-// mongoose
-//   .connect("mongodb://localhost:27017/employeeDBtest")
-//   .then(() => console.log("MongoDB Connected"))
-//   .catch(err => console.log(err));
 
 mongoose
   .connect("mongodb+srv://nikhilhulawale18_db_user:nikhil%4018@cluster0.2zivetb.mongodb.net/employeeDBtest")
